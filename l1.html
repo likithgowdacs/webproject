@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Royal Spirits | Premium Liquor Store</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="l2.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <div class="logo">Royal Spirits</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#brands">Brands</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+            <a href="#feedback">Feedback</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Beverages</h1>
+            <p>Authorized dealer of top national & international liquor brands</p>
+            <button onclick="scrollToSection('brands')">Explore Brands</button>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+        <h2>About Our Shop</h2>
+        <p>
+            Royal Spirits is a trusted liquor store offering premium beers,
+            wines, and spirits. We focus on authenticity, quality service,
+            and customer satisfaction. Our shop follows all government
+            regulations and provides a safe, premium buying experience.
+        </p>
+
+        <div class="features">
+            <div class="feature-card">
+                <h3>✔ Licensed Store</h3>
+                <p>Government authorized liquor retailer</p>
+            </div>
+            <div class="feature-card">
+                <h3>✔ Genuine Brands</h3>
+                <p>100% original products</p>
+            </div>
+            <div class="feature-card">
+                <h3>✔ Customer First</h3>
+                <p>Friendly staff & fair pricing</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- BRANDS -->
+    <section class="brands" id="brands">
+        <h2>Our Popular Brands</h2>
+
+        <div class="brand-grid">
+            <div class="brand-card highlight">
+                <h3>Kingfisher</h3>
+                <p>India’s most loved premium beer brand</p>
+            </div>
+            <div class="brand-card">
+                <h3>Royal Stag</h3>
+                <p>Classic Indian whisky</p>
+            </div>
+            <div class="brand-card">
+                <h3>Blenders Pride</h3>
+                <p>Smooth premium whisky</p>
+            </div>
+            <div class="brand-card">
+                <h3>Signature</h3>
+                <p>Bold & strong whisky taste</p>
+            </div>
+            <div class="brand-card">
+                <h3>McDowell’s No.1</h3>
+                <p>Trusted for generations</p>
+            </div>
+            <div class="brand-card">
+                <h3>Imperial Blue</h3>
+                <p>Grain whisky for everyday taste</p>
+            </div>
+            <div class="brand-card">
+                <h3>Smirnoff</h3>
+                <p>International vodka brand</p>
+            </div>
+            <div class="brand-card">
+                <h3>Absolut</h3>
+                <p>Premium imported vodka</p>
+            </div>
+            <div class="brand-card">
+                <h3>Haywards 5000</h3>
+                <p>Strong & popular beer</p>
+            </div>
+            <div class="brand-card">
+                <h3>Others</h3>
+                <p>Vodka, Rum, Wine & Imported brands</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery" id="gallery">
+        <h2>Shop Gallery</h2>
+
+        <div class="image-grid">
+            <div class="img-box"><img src="king.jpg" alt="Beer"></div>
+            <div class="img-box"><img src="mc.jpg" alt="Whisky"></div>
+            <div class="img-box"><img src="aa.jpg" alt="McDowell’s"></div>
+            <div class="img-box"><img src="old.jpeg" alt="Old Monk"></div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+        <div class="contact-box">
+            <p><strong>Shop Name:</strong> Bar And Restaurant</p>
+            <p><strong>Location:</strong> Main Road, Your City</p>
+            <p><strong>Phone:</strong> +91 9XXXXXXXXX</p>
+            <p><strong>Timing:</strong> 10:00 AM – 10:00 PM</p>
+        </div>
+    </section>
+
+    <!-- FEEDBACK -->
+    <section id="feedback" class="feedback">
+        <h2>Feedback</h2>
+        <p>We value your feedback. Please share your experience with us.</p>
+
+        <form id="feedbackForm">
+            <input type="text" id="fbName" placeholder="Your Name" required>
+            <input type="email" id="fbEmail" placeholder="Your Email" required>
+            <textarea id="fbText" rows="5" placeholder="Your Feedback" required></textarea>
+
+            <button type="submit">Submit Feedback</button>
+            <button type="button" onclick="clearForm()">Clear</button>
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 Royal Spirits | Business Portfolio</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="l3.js"></script>
+    <script>
+        function scrollToSection(id) {
+            document.getElementById(id).scrollIntoView({ behavior: "smooth" });
+        }
+
+        function clearForm() {
+            document.getElementById("feedbackForm").reset();
+        }
+    </script>
+
+</body>
+</html>

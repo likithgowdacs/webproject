@@ -1,0 +1,261 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f4f4f4;
+    color: #222;
+}
+
+/* NAVBAR */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+    background: #111;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+.img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+    color: #f1c40f;
+}
+
+nav a {
+    color: #fff;
+    margin-left: 20px;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #f1c40f;
+}
+
+/* HERO */
+.hero {
+    height: 90vh;
+    background:
+        linear-gradient(
+            rgba(0,0,0,0.75),
+            rgba(0,0,0,0.75)
+        ),
+        url("b1.webp");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    text-align: center;
+}
+
+
+.hero-content h1 {
+    font-size: 48px;
+}
+
+.hero-content p {
+    margin: 15px 0;
+    font-size: 18px;
+}
+
+.hero-content button {
+    padding: 12px 25px;
+    border: none;
+    background: #f1c40f;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* SECTIONS */
+section {
+    padding: 60px 80px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 32px;
+}
+
+/* ABOUT */
+.about p {
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+}
+
+.features {
+    display: flex;
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.feature-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    flex: 1;
+}
+
+/* BRANDS */
+/* ================= BRAND HOVER EFFECT ================= */
+
+.brand-card {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    border: 2px solid transparent;
+}
+
+/* Hover effect */
+.brand-card:hover {
+    transform: translateY(-10px) scale(1.03);
+    border-color: #f1c40f;
+    box-shadow: 0 12px 25px rgba(241, 196, 15, 0.35);
+    background: #fffdf5;
+}
+
+/* Title color change */
+.brand-card:hover h3 {
+    color: #f1c40f;
+}
+
+/* Description color */
+.brand-card:hover p {
+    color: #333;
+}
+
+/* Special highlight card stays premium */
+.brand-card.highlight {
+    border: 2px solid #f1c40f;
+}
+
+.brand-card.highlight:hover {
+    background: #fff9e6;
+    box-shadow: 0 15px 30px rgba(241, 196, 15, 0.45);
+}
+
+.brands{
+    margin-top: 265px;
+}
+.brand-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.brand-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.highlight {
+    border: 2px solid #f1c40f;
+}
+
+/* GALLERY */
+.gallery{
+    margin-top: 265px;
+}
+.image-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.img-box {
+    background: #ddd;
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #777;
+    border-radius: 8px;
+}
+
+.note {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+/* CONTACT */
+.contact-box {
+    background: white;
+    padding: 30px;
+    max-width: 500px;
+    margin: auto;
+    border-radius: 10px;
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+.feedback {
+    padding: 60px 20px;
+    background: #f8f8f8;
+    text-align: center;
+}
+
+.feedback h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.feedback p {
+    margin-bottom: 30px;
+    color: #555;
+}
+
+.feedback form {
+    max-width: 500px;
+    margin: auto;
+}
+
+.feedback input,
+.feedback textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: Poppins, sans-serif;
+}
+
+.feedback button {
+    background: #000;
+    color: #fff;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.feedback button:hover {
+    background: #444;
+}
